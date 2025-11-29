@@ -1,0 +1,57 @@
+.contact-manager {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.contact-manager h2 {
+  text-align: center;
+ color: #0761c2;
+  margin-bottom: 15px;
+  margin-top:20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color:#f9f9f9
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+button {
+  margin: 2px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn { 
+  background-color: #ffc107; 
+  color: #000; 
+}
+.delete-btn { 
+  background-color: #dc3545; 
+  color: #fff; 
+}
+.save-btn { 
+  background-color: #28a745; 
+  color: #fff; 
+}
+.cancel-btn { 
+  background-color: #fd1f1f; 
+  color: #fff; 
+}
